@@ -1,13 +1,9 @@
 ## Hi, I'm Lorin!
-Computer Science Student @ De La Salle Lipa | Aspiring Data Scientist  
+Computer Science Student @ De La Salle Lipa | Aspiring Full-Stack Developer
 📍 Lipa City, Batangas, Philippines • 🔗 LinkedIn Profile: [LinkedIn](https://www.linkedin.com/in/lorin-realon-4a12a2450/) • ✉️ Email: [lorin.angeles.realon@gmail.com](mailto:lorin.angeles.realon@gmail.com)
 
----
-
 ## About Me
-I am a first-year Computer Science student exploring Data Science. Currently, I am focused on building strong software engineering fundamentals and learning how to clean, analyze, and turn raw data into clear, actionable insights.
-
----
+I'm a first-year Computer Science student exploring frontend, backend, databases, and data science. I'm currently building strong software engineering fundamentals and learning to clean and analyze raw data and turn it into clear, actionable insights.
 
 ## Technical Skills
 
